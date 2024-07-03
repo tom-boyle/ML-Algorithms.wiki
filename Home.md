@@ -199,5 +199,5 @@ To learn more about the algorithms implemented in this repository, check out the
 
 ### Contact
 
-For any questions or issues, feel free to open an issue in this repository or contact me directly via twitter.
+For any questions or issues, feel free to open an issue in this repository or contact me directly via [X](https://x.com/tomlikestocode).
 
