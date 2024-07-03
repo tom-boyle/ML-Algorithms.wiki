@@ -184,3 +184,20 @@ To install the necessary libraries, you can use the provided `requirements.txt` 
 
 ```bash
 pip install -r requirements.txt
+```
+
+### Contributing
+
+Feel free to fork this repository and submit pull requests. For major changes, please open an issue first to discuss what you would like to change. Contributions are welcome to add new algorithms, improve existing ones, or enhance documentation.
+
+### Further Resources
+
+To learn more about the algorithms implemented in this repository, check out the following resources:
+- [scikit-learn documentation](https://scikit-learn.org/stable/user_guide.html)
+- [TensorFlow documentation](https://www.tensorflow.org/api_docs)
+- [Gymnasium documentation](https://gymnasium.farama.org/)
+
+### Contact
+
+For any questions or issues, feel free to open an issue in this repository or contact me directly via twitter.
+
